@@ -9,16 +9,17 @@ Durante la Semana 6 se construyeron versiones navegables de los prototipos web y
 | Evidencia | Enlace |
 | --- | --- |
 | Prototipo web publicado | [Abrir Solventa Web](https://juanes545.github.io/solventa-web/) |
-| Repositorio del prototipo web | [JUANES545/solventa-web](https://github.com/JUANES545/solventa-web) |
-| Repositorio del prototipo movil | [JUANES545/solventa-app](https://github.com/JUANES545/solventa-app) |
 | APK de la aplicacion movil | [Descargar ultima version](https://github.com/JUANES545/solventa-app/releases/latest/download/solventa.apk) |
-| Inventario de pruebas exploratorias | PENDIENTE: agregar enlace al archivo diligenciado |
-| Videos de pruebas con usuarios | PENDIENTE: agregar enlaces registrados en el inventario |
+| Repositorio del prototipo web | [Solventa Web](https://github.com/JUANES545/solventa-web) |
+| Repositorio del prototipo movil | [Solventa App](https://github.com/JUANES545/solventa-app) |
+| Inventario de pruebas exploratorias V3 | [Abrir inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_gomeza1_uniandes_edu_co/IQDwII5CJqksQLqjId5G72GpAZDM_5AIyVvgfZzRHT4R6uk?e=bsxn5m) |
 | Video de presentacion del avance | PENDIENTE: agregar enlace al video del equipo |
 
 ## Prototipo web
 
-La version disponible corresponde actualmente al portal del cliente. Incluye:
+La version web incluye portales separados para cliente y asesor, con sesiones y permisos independientes.
+
+### Portal del cliente
 
 - Inicio de sesion con una cuenta de demostracion.
 - Panel de inicio con resumen de productos y accesos principales.
@@ -29,7 +30,29 @@ La version disponible corresponde actualmente al portal del cliente. Incluye:
 - Gestion del perfil, configuracion y ayuda.
 - Soporte inicial de accesibilidad, localizacion e internacionalizacion.
 
-Como siguiente incremento se implementara el rol de asesor para soportar la venta asistida. Los portales de operaciones y socios estan contemplados en el alcance general del proyecto, pero sus flujos detallados aun deben definirse antes de implementarlos.
+### Portal del asesor
+
+- Inicio de sesion con el rol `ADVISOR` y redireccion automatica a su portal.
+- Dashboard con indicadores comerciales simulados.
+- Busqueda de clientes por nombre, documento o correo.
+- Ficha del cliente con estado de KYC, consentimiento, polizas y cotizaciones.
+- Contexto persistente para identificar al cliente que esta siendo atendido.
+- Cotizacion asistida con formulario de viaje y comparacion de planes.
+- Registro explicito del consentimiento entregado por el cliente.
+- Preparacion de la suscripcion y entrega de la cotizacion al cliente.
+- Historial con trazabilidad del asesor y del cliente asociados.
+- Estados simulados de carga, resultados vacios y errores.
+
+Los guards separan las rutas `/app` y `/advisor` e impiden el acceso cruzado entre los dos portales. No se agregaron modulos vacios de operaciones o socios.
+
+### Validacion web
+
+- 21 pruebas automatizadas aprobadas.
+- Analisis de ESLint y compilacion de produccion aprobados.
+- Configuracion de GitHub Pages conservada con `base href="/solventa-web/"`.
+- 48 comprobaciones de accesibilidad sin infracciones WCAG A/AA.
+- Recorrido completo del asesor y regresion del portal del cliente verificados.
+- Cinco vistas moviles del portal del asesor revisadas sin desbordamiento horizontal.
 
 ## Prototipo movil
 
@@ -50,12 +73,4 @@ Los dos prototipos trabajan con repositorios de datos simulados y no consumen to
 
 ## Pruebas con usuarios
 
-Las pruebas exploratorias deben registrar el dispositivo utilizado, el escenario ejecutado, el enlace al video y los hallazgos encontrados. Los videos de las pruebas con usuarios son evidencias distintas del video general en el que el equipo presenta el avance.
-
-## Limitaciones y siguientes pasos
-
-- Unificar los datos de la persona de demostracion entre web y movil.
-- Integrar el portal web para asesores y validar el flujo de venta asistida.
-- Definir con mayor detalle los permisos y recorridos de operaciones y socios antes de construirlos.
-- Reemplazar gradualmente los repositorios simulados por adaptadores de API.
-- Incorporar los hallazgos obtenidos durante las pruebas exploratorias.
+El Inventario de pruebas exploratorias V3 registra la aplicacion y version evaluadas, el ambiente de pruebas, los escenarios ejecutados, los enlaces a los videos y los errores o incidencias encontrados. Por esta razon, los videos individuales de las pruebas se consultan directamente desde ese documento.
