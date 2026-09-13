@@ -13,7 +13,7 @@ Durante la Semana 6 se construyeron versiones navegables de los prototipos web y
 | Repositorio del prototipo web | [Solventa Web](https://github.com/JUANES545/solventa-web) |
 | Repositorio del prototipo movil | [Solventa App](https://github.com/JUANES545/solventa-app) |
 | Inventario de pruebas exploratorias V3 | [Abrir inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_gomeza1_uniandes_edu_co/IQDwII5CJqksQLqjId5G72GpAZDM_5AIyVvgfZzRHT4R6uk?e=bsxn5m) |
-| Video de presentacion del avance | PENDIENTE: agregar enlace al video del equipo |
+| Video de presentacion del avance | [Ver video del prototipo web](https://uniandes-my.sharepoint.com/:v:/g/personal/a_arandio_uniandes_edu_co/IQBjtHoLED1WSprXk8eXq2foAZRlG2Uj9YMicLxLTQh5Axc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=KT7XFh) |
 
 ## Prototipo web
 
@@ -31,10 +31,6 @@ La version web incluye un portal de autoservicio para el cliente y otro de venta
 | **Asesor: ficha del cliente** | **Asesor: historial de cotizaciones** |
 | ![Ficha del cliente](images/semana-6/web/07-asesor-ficha-cliente.png) | ![Historial de cotizaciones asistidas](images/semana-6/web/08-asesor-cotizacion-historial.png) |
 
-### Validacion web
-
-La compilacion para GitHub Pages, ESLint y las 21 pruebas automatizadas finalizaron correctamente. Tambien se ejecutaron 48 comprobaciones de accesibilidad WCAG A/AA sin encontrar infracciones y se reviso el comportamiento adaptable del portal del asesor.
-
 ## Prototipo movil
 
 La aplicacion movil esta dirigida al cliente asegurado y contiene:
@@ -47,10 +43,6 @@ La aplicacion movil esta dirigida al cliente asegurado y contiene:
 - Consulta de notificaciones y perfil.
 - Uso de controles reales del dispositivo para seleccionar imagenes y obtener la ubicacion, manteniendo simulado el envio al servidor.
 - Soporte inicial para espanol e ingles, accesibilidad y orientacion vertical.
-
-## Alcance tecnico actual
-
-Los dos prototipos trabajan con repositorios de datos simulados y no consumen todavia los microservicios de Solventa. La estructura se preparo para reemplazar estos datos por integraciones HTTP sin rehacer las pantallas ni la logica de presentacion.
 
 ## Pruebas con usuarios
 
