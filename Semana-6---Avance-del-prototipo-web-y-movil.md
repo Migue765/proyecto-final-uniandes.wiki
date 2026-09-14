@@ -4,17 +4,25 @@
 
 Durante la Semana 6 se construyeron versiones navegables de los prototipos web y movil de Solventa. Estas versiones usan datos simulados y permiten validar los flujos principales, la navegacion y algunas condiciones de usabilidad antes de integrar los servicios reales del backend.
 
-## Evidencias
+## Acceso a los prototipos
 
-| Evidencia | Enlace |
+| Recurso | Enlace |
 | --- | --- |
 | Prototipo web publicado | [Abrir Solventa Web](https://juanes545.github.io/solventa-web/) |
 | APK de la aplicacion movil | [Descargar ultima version](https://github.com/JUANES545/solventa-app/releases/latest/download/solventa.apk) |
 | Repositorio del prototipo web | [Solventa Web](https://github.com/JUANES545/solventa-web) |
 | Repositorio del prototipo movil | [Solventa App](https://github.com/JUANES545/solventa-app) |
+
+## Evidencias de validacion
+
+| Evidencia | Enlace |
+| --- | --- |
 | Inventario de pruebas exploratorias V3 | [Abrir inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_gomeza1_uniandes_edu_co/IQDwII5CJqksQLqjId5G72GpAZDM_5AIyVvgfZzRHT4R6uk?e=bsxn5m) |
-| Condiciones de usabilidad | [Ver accesibilidad, localizacion e internacionalizacion](#condiciones-de-usabilidad) |
-| Video de presentacion del avance | [Ver video del prototipo web](https://uniandes-my.sharepoint.com/:v:/g/personal/a_arandio_uniandes_edu_co/IQBjtHoLED1WSprXk8eXq2foAZRlG2Uj9YMicLxLTQh5Axc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=KT7XFh) |
+| Video de presentacion del avance | [Ver presentacion](https://uniandes-my.sharepoint.com/:v:/g/personal/a_arandio_uniandes_edu_co/IQBjtHoLED1WSprXk8eXq2foAZRlG2Uj9YMicLxLTQh5Axc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=KT7XFh) |
+| Usuario 1 - prueba del prototipo web | [Ver prueba con usuario](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_gomeza1_uniandes_edu_co/IQCC9ZIIpWq_QqVehym8pfi4AeQuNJIO7P6gh-STqThKFnQ?e=XHmekv) |
+| Usuario 1 - prueba del prototipo movil | [Ver prueba con usuario](https://uniandes-my.sharepoint.com/:v:/g/personal/ma_gomeza1_uniandes_edu_co/IQAnWr4_JAqKQrw_e_LsK6dSAVVowLJ7HN8wFhGhfWSeNlg?e=OiqdGB) |
+| Usuario 2 - prueba del prototipo web | Enlace por agregar |
+| Usuario 2 - prueba del prototipo movil | Enlace por agregar |
 
 ## Prototipo web
 
