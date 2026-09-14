@@ -13,6 +13,7 @@ Durante la Semana 6 se construyeron versiones navegables de los prototipos web y
 | Repositorio del prototipo web | [Solventa Web](https://github.com/JUANES545/solventa-web) |
 | Repositorio del prototipo movil | [Solventa App](https://github.com/JUANES545/solventa-app) |
 | Inventario de pruebas exploratorias V3 | [Abrir inventario de pruebas](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_gomeza1_uniandes_edu_co/IQDwII5CJqksQLqjId5G72GpAZDM_5AIyVvgfZzRHT4R6uk?e=bsxn5m) |
+| Condiciones de usabilidad | [Ver accesibilidad, localizacion e internacionalizacion](#condiciones-de-usabilidad) |
 | Video de presentacion del avance | [Ver video del prototipo web](https://uniandes-my.sharepoint.com/:v:/g/personal/a_arandio_uniandes_edu_co/IQBjtHoLED1WSprXk8eXq2foAZRlG2Uj9YMicLxLTQh5Axc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=KT7XFh) |
 
 ## Prototipo web
@@ -33,16 +34,23 @@ La version web incluye un portal de autoservicio para el cliente y otro de venta
 
 ## Prototipo movil
 
-La aplicacion movil esta dirigida al cliente asegurado y contiene:
+La aplicacion movil permite recorrer los flujos principales del cliente asegurado: registro y verificacion de identidad, consulta de polizas, cotizacion de viaje y reporte de siniestros. Los datos y envios son simulados, pero el prototipo utiliza controles del dispositivo para seleccionar evidencias y obtener la ubicacion.
 
-- Registro, inicio de sesion, recuperacion de acceso y aceptacion de terminos.
-- Verificacion de identidad y flujo KYC simulado.
-- Consulta de polizas y funcionamiento sin conexion para informacion disponible localmente.
-- Cotizacion y contratacion simulada de un seguro de viaje.
-- Registro de siniestros con seleccion de poliza, ubicacion y evidencias.
-- Consulta de notificaciones y perfil.
-- Uso de controles reales del dispositivo para seleccionar imagenes y obtener la ubicacion, manteniendo simulado el envio al servidor.
-- Soporte inicial para espanol e ingles, accesibilidad y orientacion vertical.
+### Capturas del mockup navegable
+
+| Registro e identidad | Inicio | Consulta de polizas | Poliza sin conexion |
+| :---: | :---: | :---: | :---: |
+| ![Registro y verificacion de identidad](images/semana-6/mobile/01-acceso-identidad.png) | ![Inicio de la aplicacion movil](images/semana-6/mobile/02-inicio.png) | ![Consulta de polizas](images/semana-6/mobile/03-polizas.png) | ![Detalle de poliza disponible sin conexion](images/semana-6/mobile/04-polizas-offline.png) |
+| **Cotizacion de viaje** | **Comparacion de planes** | **Reporte de siniestro** | **Resultado del reporte** |
+| ![Formulario de cotizacion de viaje](images/semana-6/mobile/05-cotizacion-viaje.png) | ![Comparacion y seleccion de planes](images/semana-6/mobile/06-comparacion-contratacion.png) | ![Reporte de siniestro con evidencias](images/semana-6/mobile/07-reporte-siniestro.png) | ![Confirmacion del reporte de siniestro](images/semana-6/mobile/08-notificaciones-resultado.png) |
+
+## Condiciones de usabilidad
+
+| Condicion | Implementacion en los prototipos |
+| --- | --- |
+| Accesibilidad | La web incluye navegacion por teclado, enlace para saltar al contenido, etiquetas ARIA y mensajes de estado. Se ejecutaron 48 comprobaciones WCAG A/AA sin infracciones. En Android se definieron etiquetas y estados semanticos, descripciones de contenido y controles con areas tactiles accesibles. |
+| Localizacion | Las fechas y los valores monetarios se presentan segun la configuracion regional activa. La web usa los formatos `es-CO` y `en-US`, mientras que Android toma la configuracion regional del dispositivo. |
+| Internacionalizacion | Los textos en espanol e ingles estan separados de la logica de la aplicacion. La web usa Transloco y Android recursos `values` y `values-en`, lo que permite cambiar el idioma sin modificar los flujos. |
 
 ## Pruebas con usuarios
 
