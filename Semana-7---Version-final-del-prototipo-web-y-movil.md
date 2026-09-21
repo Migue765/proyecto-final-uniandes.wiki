@@ -29,13 +29,13 @@ La version final de Solventa define la navegacion y la funcionalidad comprometid
 
 | Mapa del recorrido | Demostracion navegable |
 | :--- | :---: |
-| Panel del asesor → Buscar cliente → Ficha del cliente → Cotizacion asistida → Perfilamiento y oferta → Suscripcion y emision.<br><br>Recorridos alternos: Ficha del cliente → Gestion de siniestro; Panel del asesor → Operacion y ciclo de vida. | <img src="images/semana-7/navegacion-web.gif" alt="Demostracion de la navegacion del prototipo web" width="360"> |
+| <img src="images/semana-7/flujo-web.svg" alt="Mapa del recorrido del prototipo web" width="430"> | <img src="images/semana-7/navegacion-web.gif" alt="Demostracion de la navegacion del prototipo web" width="360"> |
 
 ## Navegacion mobile
 
 | Mapa del recorrido | Demostracion navegable |
 | :--- | :---: |
-| Acceso → Inicio → Cotizacion de viaje → Planes → Pago y OTP → Poliza emitida.<br><br>Recorridos alternos: Inicio → Oferta hipotecaria → Estado de suscripcion; Poliza → Reportar siniestro → Evidencias → Ubicacion → Confirmacion y seguimiento. | <img src="images/semana-7/navegacion-mobile.gif" alt="Demostracion de la navegacion del prototipo mobile" width="360"> |
+| <img src="images/semana-7/flujo-mobile.svg" alt="Mapa del recorrido del prototipo mobile" width="430"> | <img src="images/semana-7/navegacion-mobile.gif" alt="Demostracion de la navegacion del prototipo mobile" width="360"> |
 
 ## Condiciones de usabilidad
 

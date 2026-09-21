@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="470" viewBox="0 0 720 470" role="img" aria-labelledby="title desc">
+  <title id="title">Flujo del prototipo mobile</title>
+  <desc id="desc">Recorridos de acceso, cotizacion y emision, vida hipotecaria y reporte de siniestro.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#007fa3"/>
+    </marker>
+    <style>
+      .box{fill:#fff;stroke:#64748b;stroke-width:2;rx:12}.main{fill:#e8eef6;stroke:#123b6d}.alt{fill:#f7f9fc;stroke:#007fa3}.line{fill:none;stroke:#007fa3;stroke-width:3;marker-end:url(#arrow)}.label{font:600 16px Arial,sans-serif;fill:#0b1f3a;text-anchor:middle}.caption{font:700 15px Arial,sans-serif;fill:#475569}
+    </style>
+  </defs>
+  <text x="20" y="27" class="caption">COTIZACION Y EMISION</text>
+  <rect class="box main" x="15" y="45" width="120" height="54"/><text class="label" x="75" y="77">Acceso</text>
+  <path class="line" d="M135 72H158"/><rect class="box main" x="168" y="45" width="110" height="54"/><text class="label" x="223" y="77">Inicio</text>
+  <path class="line" d="M278 72H301"/><rect class="box main" x="311" y="45" width="130" height="54"/><text class="label" x="376" y="68">Cotizacion</text><text class="label" x="376" y="87">de viaje</text>
+  <path class="line" d="M441 72H464"/><rect class="box main" x="474" y="45" width="105" height="54"/><text class="label" x="526" y="77">Planes</text>
+  <path class="line" d="M579 72H602"/><rect class="box main" x="612" y="45" width="95" height="54"/><text class="label" x="659" y="68">Pago y</text><text class="label" x="659" y="87">OTP</text>
+  <path class="line" d="M659 99V124"/><rect class="box main" x="569" y="134" width="138" height="54"/><text class="label" x="638" y="156">Poliza</text><text class="label" x="638" y="175">emitida</text>
+  <text x="20" y="236" class="caption">VIDA HIPOTECARIA</text>
+  <rect class="box alt" x="15" y="252" width="180" height="58"/><text class="label" x="105" y="276">Oferta preparada</text><text class="label" x="105" y="296">por asesor</text>
+  <path class="line" d="M195 281H228"/><rect class="box alt" x="238" y="252" width="180" height="58"/><text class="label" x="328" y="276">Estado de</text><text class="label" x="328" y="296">suscripcion</text>
+  <path class="line" d="M418 281H451"/><rect class="box alt" x="461" y="252" width="180" height="58"/><text class="label" x="551" y="286">Poliza</text>
+  <text x="20" y="360" class="caption">REPORTE DE SINIESTRO</text>
+  <rect class="box alt" x="15" y="378" width="118" height="58"/><text class="label" x="74" y="402">Reportar</text><text class="label" x="74" y="422">siniestro</text>
+  <path class="line" d="M133 407H153"/><rect class="box alt" x="163" y="378" width="110" height="58"/><text class="label" x="218" y="412">Evidencias</text>
+  <path class="line" d="M273 407H293"/><rect class="box alt" x="303" y="378" width="110" height="58"/><text class="label" x="358" y="412">Ubicacion</text>
+  <path class="line" d="M413 407H433"/><rect class="box alt" x="443" y="378" width="118" height="58"/><text class="label" x="502" y="402">Revision y</text><text class="label" x="502" y="422">confirmacion</text>
+  <path class="line" d="M561 407H581"/><rect class="box alt" x="591" y="378" width="116" height="58"/><text class="label" x="649" y="412">Seguimiento</text>
+</svg>
