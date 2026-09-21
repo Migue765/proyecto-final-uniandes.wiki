@@ -4,14 +4,13 @@
 
 La version final de Solventa define la navegacion y la funcionalidad comprometidas para Proyecto Final 2. Ambos canales comparten marca, sistema de diseño y lenguaje del negocio, pero responden a necesidades diferentes.
 
-| Prototipo web | Prototipo mobile |
-| :---: | :---: |
-| **Asesor y operacion** | **Cliente asegurado** |
-| Venta asistida, perfilamiento, suscripcion, siniestros y ciclo de vida. | Acceso, cotizacion, polizas offline, evidencias, ubicacion y avisos. |
-| **[Abrir prototipo web navegable](https://www.figma.com/proto/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-diseno-y-prototipo-final?node-id=2011-2&starting-point-node-id=2011%3A2&page-id=2019%3A35&scaling=scale-down&content-scaling=fixed)** | **[Abrir prototipo mobile navegable](https://www.figma.com/proto/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-diseno-y-prototipo-final?node-id=2031-11&starting-point-node-id=2031%3A11&page-id=2031%3A2&scaling=scale-down&content-scaling=fixed)** |
-| [Abrir web publicada](https://juanes545.github.io/solventa-web/) | [Descargar APK](https://github.com/JUANES545/solventa-app/releases/download/v0.3.0/solventa.apk) |
+## Acceso directo
 
-> **Archivo Figma:** [Abrir sistema de diseño y prototipo final](https://www.figma.com/design/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-dise%C3%B1o--Copia-)
+| Sistema de diseño | Prototipo web | Prototipo mobile |
+| :---: | :---: | :---: |
+| <img src="images/semana-7/sistema-de-diseno.gif" alt="Recorrido por el sistema de diseño de Solventa" width="280"> | <img src="images/semana-7/prototipo-web.gif" alt="Navegacion del prototipo web de Solventa" width="280"> | <img src="images/semana-7/prototipo-mobile.gif" alt="Navegacion del prototipo mobile de Solventa" width="280"> |
+| Fundamentos, variables y componentes | Asesor y operacion | Cliente asegurado |
+| **[Abrir archivo Figma](https://www.figma.com/design/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-dise%C3%B1o--Copia-)** | **[Abrir prototipo web](https://www.figma.com/proto/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-diseno-y-prototipo-final?node-id=2011-2&starting-point-node-id=2011%3A2&page-id=2019%3A35&scaling=scale-down&content-scaling=fixed)** | **[Abrir prototipo mobile](https://www.figma.com/proto/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-diseno-y-prototipo-final?node-id=2031-11&starting-point-node-id=2031%3A11&page-id=2031%3A2&scaling=scale-down&content-scaling=fixed)** |
 
 ## Cobertura por canal
 
@@ -65,22 +64,15 @@ flowchart LR
 | Internacionalizacion | Web usa Transloco y Android usa recursos `values` y `values-en`; el diseño contempla expansion del texto. |
 | Continuidad | Marca, tipografia, colores, estados y terminologia se mantienen entre web y mobile. |
 
-## Evidencias y accesos
+## Implementacion y validacion
 
-| Sistema de diseño | Prototipo web | Prototipo mobile |
-| :---: | :---: | :---: |
-| <img src="images/semana-7/sistema-de-diseno.gif" alt="Recorrido por el sistema de diseño de Solventa" width="280"> | <img src="images/semana-7/prototipo-web.gif" alt="Navegacion del prototipo web de Solventa" width="280"> | <img src="images/semana-7/prototipo-mobile.gif" alt="Navegacion del prototipo mobile de Solventa" width="280"> |
-
-| Recurso | Enlace |
+| Recurso | Proposito |
 | --- | --- |
-| Prototipo final en Figma (Sistema de diseño) | [Abrir archivo](https://www.figma.com/design/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-dise%C3%B1o--Copia-) |
-| Prototipo web navegable | [Abrir Presentation Mode](https://www.figma.com/proto/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-diseno-y-prototipo-final?node-id=2011-2&starting-point-node-id=2011%3A2&page-id=2019%3A35&scaling=scale-down&content-scaling=fixed) |
-| Prototipo mobile navegable | [Abrir Presentation Mode](https://www.figma.com/proto/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-diseno-y-prototipo-final?node-id=2031-11&starting-point-node-id=2031%3A11&page-id=2031%3A2&scaling=scale-down&content-scaling=fixed) |
-| Web publicada | [Abrir avance de implementacion](https://juanes545.github.io/solventa-web/) - version en desarrollo que busca mantener fidelidad con el prototipo final en Figma. |
-| APK Android | [Descargar APK](https://github.com/JUANES545/solventa-app/releases/download/v0.3.0/solventa.apk) |
-| Repositorio web | [JUANES545/solventa-web](https://github.com/JUANES545/solventa-web) |
-| Repositorio mobile | [JUANES545/solventa-app](https://github.com/JUANES545/solventa-app) |
-| Pruebas exploratorias | [Abrir inventario](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_gomeza1_uniandes_edu_co/IQCxAzLAEEjRSZB502CSeOuEAZBJbKARbO2n-ukhYCMWpVs?e=SCbUoI) |
+| [Web publicada](https://juanes545.github.io/solventa-web/) | Avance de implementacion que busca mantener fidelidad con el prototipo final en Figma. |
+| [APK Android](https://github.com/JUANES545/solventa-app/releases/download/v0.3.0/solventa.apk) | Version ejecutable del avance mobile. |
+| [Repositorio web](https://github.com/JUANES545/solventa-web) | Codigo fuente y automatizacion del canal web. |
+| [Repositorio mobile](https://github.com/JUANES545/solventa-app) | Codigo fuente, pruebas y releases del canal mobile. |
+| [Pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_gomeza1_uniandes_edu_co/IQCxAzLAEEjRSZB502CSeOuEAZBJbKARbO2n-ukhYCMWpVs?e=SCbUoI) | Inventario y evidencias de validacion con usuarios. |
 
 ## Alcance del prototipo
 
