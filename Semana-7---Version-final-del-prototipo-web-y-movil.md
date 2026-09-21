@@ -67,16 +67,20 @@ flowchart LR
 
 ## Evidencias y accesos
 
+| Sistema de diseno | Prototipo web | Prototipo mobile |
+| :---: | :---: | :---: |
+| <img src="images/semana-7/sistema-de-diseno.gif" alt="Recorrido por el sistema de diseno de Solventa" width="280"> | <img src="images/semana-7/prototipo-web.gif" alt="Navegacion del prototipo web de Solventa" width="280"> | <img src="images/semana-7/prototipo-mobile.gif" alt="Navegacion del prototipo mobile de Solventa" width="280"> |
+
 | Recurso | Enlace |
 | --- | --- |
-| Prototipo final en Figma | [Abrir archivo](https://www.figma.com/design/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-dise%C3%B1o--Copia-) |
+| Prototipo final en Figma (Sistema de diseno) | [Abrir archivo](https://www.figma.com/design/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-dise%C3%B1o--Copia-) |
 | Prototipo web navegable | **Pendiente: agregar enlace de Presentation Mode** |
 | Prototipo mobile navegable | **Pendiente: agregar enlace de Presentation Mode** |
-| Web publicada | [Abrir Solventa Web](https://juanes545.github.io/solventa-web/) |
-| APK Android `v0.3.0` | [Descargar APK](https://github.com/JUANES545/solventa-app/releases/download/v0.3.0/solventa.apk) |
+| Web publicada | [Abrir avance de implementacion](https://juanes545.github.io/solventa-web/) - version en desarrollo que busca mantener fidelidad con el prototipo final en Figma. |
+| APK Android | [Descargar APK](https://github.com/JUANES545/solventa-app/releases/download/v0.3.0/solventa.apk) |
 | Repositorio web | [JUANES545/solventa-web](https://github.com/JUANES545/solventa-web) |
 | Repositorio mobile | [JUANES545/solventa-app](https://github.com/JUANES545/solventa-app) |
-| Pruebas exploratorias | [Abrir inventario](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_gomeza1_uniandes_edu_co/IQDwII5CJqksQLqjId5G72GpAZDM_5AIyVvgfZzRHT4R6uk?e=bsxn5m) |
+| Pruebas exploratorias | [Abrir inventario](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_gomeza1_uniandes_edu_co/IQCxAzLAEEjRSZB502CSeOuEAZBJbKARbO2n-ukhYCMWpVs?e=SCbUoI) |
 
 ## Alcance del prototipo
 
