@@ -27,33 +27,15 @@ La version final de Solventa define la navegacion y la funcionalidad comprometid
 
 ## Navegacion web
 
-```mermaid
-flowchart LR
-    A[Panel del asesor] --> B[Buscar cliente]
-    B --> C[Ficha del cliente]
-    C --> D[Cotizacion asistida]
-    D --> E[Perfilamiento y oferta]
-    E --> F[Suscripcion y emision]
-    C --> G[Gestion de siniestro]
-    A --> H[Operacion y ciclo de vida]
-```
+| Mapa del recorrido | Demostracion navegable |
+| :--- | :---: |
+| Panel del asesor → Buscar cliente → Ficha del cliente → Cotizacion asistida → Perfilamiento y oferta → Suscripcion y emision.<br><br>Recorridos alternos: Ficha del cliente → Gestion de siniestro; Panel del asesor → Operacion y ciclo de vida. | <img src="images/semana-7/navegacion-web.gif" alt="Demostracion de la navegacion del prototipo web" width="360"> |
 
 ## Navegacion mobile
 
-```mermaid
-flowchart LR
-    A[Acceso] --> B[Inicio]
-    B --> C[Cotizacion de viaje]
-    C --> D[Planes]
-    D --> E[Pago y OTP]
-    E --> F[Poliza emitida]
-    B --> G[Oferta hipotecaria]
-    G --> H[Estado de suscripcion]
-    F --> I[Reportar siniestro]
-    I --> J[Evidencias]
-    J --> K[Ubicacion]
-    K --> L[Confirmacion y seguimiento]
-```
+| Mapa del recorrido | Demostracion navegable |
+| :--- | :---: |
+| Acceso → Inicio → Cotizacion de viaje → Planes → Pago y OTP → Poliza emitida.<br><br>Recorridos alternos: Inicio → Oferta hipotecaria → Estado de suscripcion; Poliza → Reportar siniestro → Evidencias → Ubicacion → Confirmacion y seguimiento. | <img src="images/semana-7/navegacion-mobile.gif" alt="Demostracion de la navegacion del prototipo mobile" width="360"> |
 
 ## Condiciones de usabilidad
 
