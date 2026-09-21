@@ -6,7 +6,8 @@ Bienvenido a la Wiki del equipo. Este espacio centraliza los avances, evidencias
 
 | Semana | Contenido | Estado |
 | --- | --- | --- |
-| Semana 6 | [Avance del prototipo web y movil](Semana-6---Avance-del-prototipo-web-y-movil) | En construccion |
+| Semana 7 | [Version final del prototipo web y movil](Semana-7---Version-final-del-prototipo-web-y-movil) | En construccion |
+| Semana 6 | [Avance del prototipo web y movil](Semana-6---Avance-del-prototipo-web-y-movil) | Entregado |
 
 ## Accesos rapidos
 
