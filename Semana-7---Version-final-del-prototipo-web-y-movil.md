@@ -27,14 +27,14 @@ La version final de Solventa define la navegacion y la funcionalidad comprometid
 
 ## Navegacion web
 
-| Mapa del recorrido | Demostracion navegable |
-| :--- | :---: |
+| Mapa del recorrido | Conexiones del prototipo |
+| :---: | :---: |
 | <img src="images/semana-7/flujo-web.svg" alt="Mapa del recorrido del prototipo web" width="430"> | <img src="images/semana-7/navegacion-web.gif" alt="Demostracion de la navegacion del prototipo web" width="360"> |
 
 ## Navegacion mobile
 
-| Mapa del recorrido | Demostracion navegable |
-| :--- | :---: |
+| Mapa del recorrido | Conexiones del prototipo |
+| :---: | :---: |
 | <img src="images/semana-7/flujo-mobile.svg" alt="Mapa del recorrido del prototipo mobile" width="430"> | <img src="images/semana-7/navegacion-mobile.gif" alt="Demostracion de la navegacion del prototipo mobile" width="360"> |
 
 ## Condiciones de usabilidad
