@@ -8,7 +8,7 @@ La version final de Solventa define la navegacion y la funcionalidad comprometid
 | :---: | :---: |
 | **Asesor y operacion** | **Cliente asegurado** |
 | Venta asistida, perfilamiento, suscripcion, siniestros y ciclo de vida. | Acceso, cotizacion, polizas offline, evidencias, ubicacion y avisos. |
-| **[Agregar enlace de Presentation Mode web]** | **[Agregar enlace de Presentation Mode mobile]** |
+| **[Abrir prototipo web navegable](https://www.figma.com/proto/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-diseno-y-prototipo-final?node-id=2011-2&starting-point-node-id=2011%3A2&page-id=2019%3A35&scaling=scale-down&content-scaling=fixed)** | **[Abrir prototipo mobile navegable](https://www.figma.com/proto/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-diseno-y-prototipo-final?node-id=2031-11&starting-point-node-id=2031%3A11&page-id=2031%3A2&scaling=scale-down&content-scaling=fixed)** |
 | [Abrir web publicada](https://juanes545.github.io/solventa-web/) | [Descargar APK](https://github.com/JUANES545/solventa-app/releases/download/v0.3.0/solventa.apk) |
 
 > **Archivo Figma:** [Abrir sistema de diseño y prototipo final](https://www.figma.com/design/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-dise%C3%B1o--Copia-)
@@ -74,8 +74,8 @@ flowchart LR
 | Recurso | Enlace |
 | --- | --- |
 | Prototipo final en Figma (Sistema de diseño) | [Abrir archivo](https://www.figma.com/design/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-dise%C3%B1o--Copia-) |
-| Prototipo web navegable | **Pendiente: agregar enlace de Presentation Mode** |
-| Prototipo mobile navegable | **Pendiente: agregar enlace de Presentation Mode** |
+| Prototipo web navegable | [Abrir Presentation Mode](https://www.figma.com/proto/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-diseno-y-prototipo-final?node-id=2011-2&starting-point-node-id=2011%3A2&page-id=2019%3A35&scaling=scale-down&content-scaling=fixed) |
+| Prototipo mobile navegable | [Abrir Presentation Mode](https://www.figma.com/proto/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-diseno-y-prototipo-final?node-id=2031-11&starting-point-node-id=2031%3A11&page-id=2031%3A2&scaling=scale-down&content-scaling=fixed) |
 | Web publicada | [Abrir avance de implementacion](https://juanes545.github.io/solventa-web/) - version en desarrollo que busca mantener fidelidad con el prototipo final en Figma. |
 | APK Android | [Descargar APK](https://github.com/JUANES545/solventa-app/releases/download/v0.3.0/solventa.apk) |
 | Repositorio web | [JUANES545/solventa-web](https://github.com/JUANES545/solventa-web) |
