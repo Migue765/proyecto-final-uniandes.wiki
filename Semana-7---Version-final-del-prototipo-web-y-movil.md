@@ -2,7 +2,7 @@
 
 ## Version final
 
-La version final de Solventa define la navegacion y la funcionalidad comprometidas para Proyecto Final 2. Ambos canales comparten marca, sistema de diseno y lenguaje del negocio, pero responden a necesidades diferentes.
+La version final de Solventa define la navegacion y la funcionalidad comprometidas para Proyecto Final 2. Ambos canales comparten marca, sistema de diseño y lenguaje del negocio, pero responden a necesidades diferentes.
 
 | Prototipo web | Prototipo mobile |
 | :---: | :---: |
@@ -11,7 +11,7 @@ La version final de Solventa define la navegacion y la funcionalidad comprometid
 | **[Agregar enlace de Presentation Mode web]** | **[Agregar enlace de Presentation Mode mobile]** |
 | [Abrir web publicada](https://juanes545.github.io/solventa-web/) | [Descargar APK](https://github.com/JUANES545/solventa-app/releases/download/v0.3.0/solventa.apk) |
 
-> **Archivo Figma:** [Abrir sistema de diseno y prototipo final](https://www.figma.com/design/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-dise%C3%B1o--Copia-)
+> **Archivo Figma:** [Abrir sistema de diseño y prototipo final](https://www.figma.com/design/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-dise%C3%B1o--Copia-)
 
 ## Cobertura por canal
 
@@ -62,18 +62,18 @@ flowchart LR
 | --- | --- |
 | Accesibilidad | Contraste, foco visible, controles de al menos 48 x 48, estados con texto, navegacion por teclado, TalkBack y muestra con texto ampliado. |
 | Localizacion | Fechas y valores monetarios se presentan segun la region; se usan COP y formatos de fecha localizados. |
-| Internacionalizacion | Web usa Transloco y Android usa recursos `values` y `values-en`; el diseno contempla expansion del texto. |
+| Internacionalizacion | Web usa Transloco y Android usa recursos `values` y `values-en`; el diseño contempla expansion del texto. |
 | Continuidad | Marca, tipografia, colores, estados y terminologia se mantienen entre web y mobile. |
 
 ## Evidencias y accesos
 
-| Sistema de diseno | Prototipo web | Prototipo mobile |
+| Sistema de diseño | Prototipo web | Prototipo mobile |
 | :---: | :---: | :---: |
-| <img src="images/semana-7/sistema-de-diseno.gif" alt="Recorrido por el sistema de diseno de Solventa" width="280"> | <img src="images/semana-7/prototipo-web.gif" alt="Navegacion del prototipo web de Solventa" width="280"> | <img src="images/semana-7/prototipo-mobile.gif" alt="Navegacion del prototipo mobile de Solventa" width="280"> |
+| <img src="images/semana-7/sistema-de-diseno.gif" alt="Recorrido por el sistema de diseño de Solventa" width="280"> | <img src="images/semana-7/prototipo-web.gif" alt="Navegacion del prototipo web de Solventa" width="280"> | <img src="images/semana-7/prototipo-mobile.gif" alt="Navegacion del prototipo mobile de Solventa" width="280"> |
 
 | Recurso | Enlace |
 | --- | --- |
-| Prototipo final en Figma (Sistema de diseno) | [Abrir archivo](https://www.figma.com/design/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-dise%C3%B1o--Copia-) |
+| Prototipo final en Figma (Sistema de diseño) | [Abrir archivo](https://www.figma.com/design/nJOUczPWhuJJT8rSKlw69o/Solventa---Sistema-de-dise%C3%B1o--Copia-) |
 | Prototipo web navegable | **Pendiente: agregar enlace de Presentation Mode** |
 | Prototipo mobile navegable | **Pendiente: agregar enlace de Presentation Mode** |
 | Web publicada | [Abrir avance de implementacion](https://juanes545.github.io/solventa-web/) - version en desarrollo que busca mantener fidelidad con el prototipo final en Figma. |
