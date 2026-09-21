@@ -4,6 +4,13 @@
 
 La version final de Solventa define la navegacion y la funcionalidad comprometidas para Proyecto Final 2. Ambos canales comparten marca, sistema de diseño y lenguaje del negocio, pero responden a necesidades diferentes.
 
+## Investigacion UX y validacion
+
+| Documento | Evidencia complementaria |
+| --- | --- |
+| **[Investigacion UX: contexto, AEIOU y benchmarking](documents/semana-7/investigacion-ux-contexto-y-benchmarking.pdf)** | **[Pruebas exploratorias con usuarios](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_gomeza1_uniandes_edu_co/IQCxAzLAEEjRSZB502CSeOuEAZBJbKARbO2n-ukhYCMWpVs?e=SCbUoI)** |
+| Sintesis de la investigacion realizada, contexto de uso, objetivos, metodos, hallazgos y oportunidades de diseño. | Inventario, ejecucion y evidencias detalladas que sustentan los hallazgos obtenidos. |
+
 ## Acceso directo
 
 | Sistema de diseño | Prototipo web | Prototipo mobile |

@@ -9,6 +9,13 @@ Bienvenido a la Wiki del equipo. Este espacio centraliza los avances, evidencias
 | Semana 7 | [Version final del prototipo web y movil](Semana-7---Version-final-del-prototipo-web-y-movil) | En construccion |
 | Semana 6 | [Avance del prototipo web y movil](Semana-6---Avance-del-prototipo-web-y-movil) | Entregado |
 
+### Evidencia destacada de Semana 7
+
+| Documento | Enlace |
+| --- | --- |
+| Investigacion UX: contexto, AEIOU y benchmarking | [Abrir PDF](documents/semana-7/investigacion-ux-contexto-y-benchmarking.pdf) |
+| Pruebas exploratorias con usuarios | [Abrir inventario y evidencias](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_gomeza1_uniandes_edu_co/IQCxAzLAEEjRSZB502CSeOuEAZBJbKARbO2n-ukhYCMWpVs?e=SCbUoI) |
+
 ## Accesos rapidos
 
 | Recurso | Enlace |
@@ -19,7 +26,7 @@ Bienvenido a la Wiki del equipo. Este espacio centraliza los avances, evidencias
 | Repositorio web | [Solventa Web](https://github.com/JUANES545/solventa-web) |
 | Repositorio movil | [Solventa App](https://github.com/JUANES545/solventa-app) |
 | Tablero de trabajo | [Jira - Proyecto SOL](https://proyectointegradorgrupo2.atlassian.net/jira/software/projects/SOL/boards/2/backlog) |
-| Pruebas exploratorias | [Inventario V3](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_gomeza1_uniandes_edu_co/IQDwII5CJqksQLqjId5G72GpAZDM_5AIyVvgfZzRHT4R6uk?e=bsxn5m) |
+| Pruebas exploratorias | [Inventario y evidencias](https://uniandes-my.sharepoint.com/:x:/g/personal/ma_gomeza1_uniandes_edu_co/IQCxAzLAEEjRSZB502CSeOuEAZBJbKARbO2n-ukhYCMWpVs?e=SCbUoI) |
 | Experimentos de arquitectura | [Experimentos](https://github.com/Migue765/proyecto-final-uniandes/wiki/Semana-7-Experimentos) |
 
 ## Como navegar esta Wiki
